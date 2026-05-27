@@ -1,0 +1,1000 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Index - Heights Safety</title>
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+
+  <!-- Favicons -->
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&family=Nunito:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+
+</head>
+
+<body class="index-page">
+
+  <header id="header" class="header sticky-top">
+
+    <!-- Upper Header -->
+    <div class="upper-header">
+      <div class="container-fluid container-xl">
+        <div class="d-flex align-items-center justify-content-between">
+
+          <!-- Logo (Centered) -->
+          <a href="index.html" class="logo d-flex align-items-center">
+            <!-- Uncomment the line below if you also wish to use an image logo -->
+            <!-- <img src="assets/img/logo.webp" alt=""> -->
+            <h1 class="sitename">Heights &amp; Safety</h1>
+          </a>
+
+          <!-- Action Icons (Right) -->
+          <div class="header-icons d-flex align-items-center">
+
+            <!-- Mobile Search Toggle -->
+            <button class="icon-btn mobile-search-toggle d-lg-none" type="button" data-bs-toggle="collapse" data-bs-target="#mobileSearch" aria-expanded="false" aria-controls="mobileSearch">
+              <i class="bi bi-search"></i>
+            </button>
+
+            <!-- Account Dropdown -->
+            <div class="dropdown account-dropdown">
+              <button class="icon-btn" data-bs-toggle="dropdown" aria-label="Account">
+                <i class="bi bi-person-circle"></i>
+              </button>
+              <div class="dropdown-menu account-panel">
+                <div class="account-panel-top">
+                  <div class="avatar-circle">
+                    <i class="bi bi-person"></i>
+                  </div>
+                  <h6>Welcome!</h6>
+                  <p>Sign in to access your account</p>
+                  <div class="account-auth-btns">
+                    <a href="login.html" class="btn btn-auth-primary">Sign In</a>
+                    <a href="register.html" class="btn btn-auth-secondary">Register</a>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+
+            <!-- Mobile Navigation Toggle -->
+            <i class="mobile-nav-toggle d-xl-none bi bi-list me-0"></i>
+
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Search Row -->
+    <div class="search-row d-none d-lg-block">
+      <div class="container-fluid container-xl">
+        <form class="search-form-row">
+          <i class="bi bi-search search-icon"></i>
+          <input type="text" class="search-field" placeholder="What are you looking for today?">
+          <button class="search-btn" type="submit">Search</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Navigation -->
+    <div class="header-nav">
+      <div class="container-fluid container-xl position-relative">
+        <nav id="navmenu" class="navmenu">
+          <ul>
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li class="dropdown extended-dropdown-1"><a href="courses.html"><span>Courses</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+              <ul>
+                <li><a href="#">
+                    <div class="icon-wrapper bg-blue"><i class="bi bi-house-door"></i></div><span>White Card Course</span>
+                  </a></li>
+                <li><a href="#">
+                    <div class="icon-wrapper bg-purple"><i class="bi bi-person"></i></div><span>Working at Heights Course</span>
+                  </a></li>
+                <li><a href="#">
+                    <div class="icon-wrapper bg-orange"><i class="bi bi-gear"></i></div><span>Confined Spaces Training</span>
+                  </a></li>
+                <li><a href="#">
+                    <div class="icon-wrapper bg-green"><i class="bi bi-bell"></i></div><span>First Aid Course</span>
+                  </a></li>
+                <li><a href="#">
+                    <div class="icon-wrapper bg-red"><i class="bi bi-shield-check"></i></div><span>Fire Safety Training</span>
+                  </a></li>
+                <li><a href="#">
+                    <div class="icon-wrapper bg-teal"><i class="bi bi-credit-card"></i></div><span>Emergency Evacuation</span>
+                  </a></li>
+              </ul>
+            </li>
+            <li class="dropdown extended-dropdown-1"><a href="courses.html"><span>More Courses</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+              <ul>
+                <li><a href="#">
+                    <div class="icon-wrapper bg-blue"><i class="bi bi-house-door"></i></div><span>Scaffolding Erect and Dismantle Safely</span>
+                  </a></li>
+                <li><a href="#">
+                    <div class="icon-wrapper bg-purple"><i class="bi bi-person"></i></div><span>Elevated Work Platform</span>
+                  </a></li>
+                <li><a href="#">
+                    <div class="icon-wrapper bg-orange"><i class="bi bi-gear"></i></div><span>Forklift Licence Training</span>
+                  </a></li>
+                <li><a href="#">
+                    <div class="icon-wrapper bg-green"><i class="bi bi-bell"></i></div><span>Overhead Cranes Training Licence Permit</span>
+                  </a></li>
+                <li><a href="#">
+                    <div class="icon-wrapper bg-red"><i class="bi bi-shield-check"></i></div><span>Truck Mounted Cranes Training Licence Permit</span>
+                  </a></li>
+                <li><a href="#">
+                    <div class="icon-wrapper bg-teal"><i class="bi bi-credit-card"></i></div><span>Risk Assessment Training Course</span>
+                  </a></li>
+              </ul>
+            </li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="enroll.html">Enrolment</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="terms.html">Terms</a></li>
+
+            <li class="products-megamenu-1"><a href="#"><span></span></a>
+
+            </li>
+          </ul>
+          <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+        </nav>
+      </div>
+    </div>
+
+    <!-- Mobile Search Form -->
+    <div class="collapse" id="mobileSearch">
+      <div class="container-fluid container-xl">
+        <form class="mobile-search-form">
+          <div class="input-group">
+            <input type="text" class="form-control" placeholder="Search products...">
+            <button class="btn" type="submit" aria-label="Search">
+              <i class="bi bi-search"></i>
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+  </header>
+
+  <main class="main">
+
+    <!-- Hero 2 Section -->
+    <section id="hero-2" class="hero-2 section">
+
+      <div class="hero-bg">
+        <img src="assets/img/construction/showcase-2.webp" alt="">
+      </div>
+
+      <div class="container position-relative">
+        <div class="row">
+          <div class="col-lg-8" data-aos="fade-up" data-aos-delay="100">
+            <span class="badge-label"><i class="bi bi-building"></i> Trusted Partner Since 2012</span>
+            <h1>Height and Safety training courses from industry experts: Corporate bookings available</h1>
+
+            <div class="hero-actions d-flex flex-wrap gap-3">
+              <a href="#projects" class="btn-main">Explore Our Courses</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /Hero 2 Section -->
+
+    <!-- Team Section -->
+    <section id="team" class="team section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Team</h2>
+
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row gy-5 justify-content-center">
+
+          <div class="col-xl-3 col-lg-4 col-md-6" data-aos="zoom-in" data-aos-delay="100">
+            <article class="crew-card">
+              <div class="crew-frame">
+                <span class="crew-shape"></span>
+                <img src="assets/img/uploads/steve.png" class="img-fluid" alt="" loading="lazy">
+                <ul class="crew-links">
+                  <li><a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a></li>
+                  <li><a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a></li>
+                  <li><a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a></li>
+                  <li><a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a></li>
+                </ul>
+              </div>
+              <div class="crew-detail">
+                <h4>Steve Carlill</h4>
+                <span class="crew-role">Founder</span>
+                <p>(BSc. HDE MBA Dip PrjMgt, SAMTRAC)</p>
+                <p>email: Steve@HeightsandSafety.com</p>
+              </div>
+            </article>
+          </div><!-- End Crew Member -->
+
+          <div class="col-xl-3 col-lg-4 col-md-6" data-aos="zoom-in" data-aos-delay="200">
+            <article class="crew-card">
+              <div class="crew-frame">
+                <span class="crew-shape"></span>
+                <img src="assets/img/uploads/lorna.png" class="img-fluid" alt="" loading="lazy">
+                <ul class="crew-links">
+                  <li><a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a></li>
+                  <li><a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a></li>
+                  <li><a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a></li>
+                  <li><a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a></li>
+                </ul>
+              </div>
+              <div class="crew-detail">
+                <h4>Lorna CArlill</h4>
+                <span class="crew-role">CO-Founder</span>
+                <p>(SAMTRAC), QBE</p>
+                <p>email: Lorna@HeightsandSafety.com</p>
+              </div>
+            </article>
+          </div><!-- End Crew Member -->
+
+        </div>
+
+      </div>
+
+    </section><!-- /Team Section -->
+
+    <!-- Steps 2 Section -->
+    <section id="steps-2" class="steps-2 section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>About Us</h2>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="steps-grid">
+
+        </div>
+
+      </div>
+
+    </section><!-- /Steps 2 Section -->
+
+    <!-- Call To Action Section -->
+    <section id="call-to-action" class="about section call-to-action">
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row align-items-center gy-5">
+          <div class="col-lg-6 order-lg-2" data-aos="fade-left" data-aos-delay="200">
+            <div class="hero-image-wrapper">
+              <img src="assets/img/uploads/nationalrecognisedtraining.jpg" alt="About Our Academy" class="img-fluid main-img">
+              <div class="floating-badge" data-aos="zoom-in" data-aos-delay="400">
+                <span class="badge-number">14+</span>
+                <span class="badge-label">Years of Excellence</span>
+              </div>
+              <div class="floating-shape"></div>
+            </div>
+          </div>
+          <div class="col-lg-6 order-lg-1" data-aos="fade-right" data-aos-delay="300">
+            <div class="intro-content">
+              <span class="section-label"><i class="bi bi-mortarboard"></i> Who We Are</span>
+              <h2>Shaping Tomorrow's Innovators With World-Class Training</h2>
+              <p>Heights &amp; Safety, RTO Training is an established Safety Training consulting company with over 15 years of experience.&nbsp;<br><br>Founded in 2012 by Steve and Lorna Carlill.</p>
+              <div class="row g-4 stats-grid">
+                <div class="col-4">
+                  <div class="stat-box">
+                    <span class="number">14</span>
+                    <span class="label">Years Active</span>
+                  </div>
+                </div>
+                <div class="col-4">
+                  <div class="stat-box">
+                    <span class="number">35+</span>
+                    <span class="label">Skilled trainers</span>
+                  </div>
+                </div>
+                <div class="col-4">
+                  <div class="stat-box">
+                    <span class="number">5k+</span>
+                    <span class="label">trainees Enrolled</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="row g-4 mt-5 pt-5 pillars-row">
+          <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
+            <div class="pillar-card pillar-mission">
+              <div class="pillar-icon">
+                <i class="bi bi-rocket-takeoff"></i>
+              </div>
+              <div class="pillar-body">
+                <h3>Our Mission</h3>
+                <p>We form meaningful long term relationships with all our clients and we are passionate about people.</p>
+              </div>
+              <div class="pillar-arrow">
+                <i class="bi bi-arrow-right"></i>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
+            <div class="pillar-card pillar-vision">
+              <div class="pillar-icon">
+                <i class="bi bi-binoculars"></i>
+              </div>
+              <div class="pillar-body">
+                <h3>Our Vision</h3>
+                <p>Our company offers a more personal edge to all your Training Compliance needs.</p>
+              </div>
+              <div class="pillar-arrow">
+                <i class="bi bi-arrow-right"></i>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4" data-aos="fade-up" data-aos-delay="300">
+            <div class="pillar-card pillar-values">
+              <div class="pillar-icon">
+                <i class="bi bi-gem"></i>
+              </div>
+              <div class="pillar-body">
+                <h3>Our Values</h3>
+                <p>We specialize in getting businesses Safety Compliant.</p>
+              </div>
+              <div class="pillar-arrow">
+                <i class="bi bi-arrow-right"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="row g-5 mt-5 pt-5 align-items-center reasons-block">
+          <div class="col-lg-5" data-aos="fade-up" data-aos-delay="100">
+            <div class="gallery-mosaic">
+              <div class="mosaic-main">
+                <img src="assets/img/uploads/emergencyevacuation.jpg" alt="Modern Campus" class="img-fluid">
+              </div>
+              <div class="mosaic-secondary">
+                <img src="assets/img/uploads/workingatheights2.jpg" alt="Student Community" class="img-fluid">
+              </div>
+              <div class="mosaic-tertiary">
+                <img src="assets/img/uploads/manholdingwhitecard.jpg" alt="Learning Environment" class="img-fluid">
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-7" data-aos="fade-up" data-aos-delay="200">
+            <div class="reasons-content">
+              <span class="section-label"><i class="bi bi-star"></i> Our Advantages</span>
+              <h2>Redefining Learning Experiences for the Digital Age</h2>
+
+              <div class="row g-4 reasons-grid">
+                <div class="col-sm-6" data-aos="fade-up" data-aos-delay="250">
+                  <div class="reason-item">
+                    <div class="reason-icon"><i class="bi bi-calendar2-check"></i></div>
+                    <h4>Adaptive Scheduling</h4>
+                    <p>Customizable learning paths that fit your routine</p>
+                  </div>
+                </div>
+                <div class="col-sm-6" data-aos="fade-up" data-aos-delay="300">
+                  <div class="reason-item">
+                    <div class="reason-icon"><i class="bi bi-people"></i></div>
+                    <h4>Expert-Led Courses</h4>
+                    <p>Mentors with real-world professional backgrounds</p>
+                  </div>
+                </div>
+                <div class="col-sm-6" data-aos="fade-up" data-aos-delay="350">
+                  <div class="reason-item">
+                    <div class="reason-icon"><i class="bi bi-play-circle"></i></div>
+                    <h4>Immersive Content</h4>
+                    <p>Hands-on projects and interactive modules</p>
+                  </div>
+                </div>
+                <div class="col-sm-6" data-aos="fade-up" data-aos-delay="400">
+                  <div class="reason-item">
+                    <div class="reason-icon"><i class="bi bi-briefcase"></i></div>
+                    <h4>Career Launchpad</h4>
+                    <p>Dedicated placement and mentorship programs</p>
+                  </div>
+                </div>
+              </div>
+              <a href="#" class="btn-discover">Explore Programs <i class="bi bi-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /Call To Action Section -->
+
+    <!-- Steps Section -->
+    <section id="steps" class="steps section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Training Steps</h2>
+
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row">
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
+            <div class="steps-content">
+              <h2>How the training is conducted</h2>
+
+              <div class="steps-cta">
+                <a href="#contact" class="btn btn-primary">Start Your Training</a>
+                <a href="#about" class="btn btn-outline">Learn More</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6" data-aos="zoom-out" data-aos-delay="300">
+            <div class="steps-list">
+              <div class="step-item">
+                <div class="step-number">01</div>
+                <div class="step-content">
+                  <h3>Practical</h3>
+                  <p>Practical, hands-on training focused on real workplace scenarios.</p>
+                </div>
+              </div>
+
+              <div class="step-item">
+                <div class="step-number">02</div>
+                <div class="step-content">
+                  <h3>Onsite</h3>
+                  <p>All training is conducted onsite at your company.</p>
+                </div>
+              </div>
+
+              <div class="step-item">
+                <div class="step-number">03</div>
+                <div class="step-content">
+                  <h3>Professional</h3>
+                  <p>Experienced, friendly, and professional trainers.</p>
+                </div>
+              </div>
+
+              <div class="step-item">
+                <div class="step-number">04</div>
+                <div class="step-content">
+                  <h3>Improved</h3>
+                  <p>Improved safety awareness and risk prevention.</p>
+                </div>
+              </div>
+
+              <div class="step-item">
+                <div class="step-number">05</div>
+                <div class="step-content">
+                  <h3>Enhanced</h3>
+                  <p>Enhanced emergency response and rescue readiness.</p>
+                </div>
+              </div>
+
+              <div class="step-item">
+                <div class="step-number">06</div>
+                <div class="step-content">
+                  <h3>People-focused</h3>
+                  <p>People-focused and supportive learning environment.</p>
+                </div>
+
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /Steps Section -->
+
+    <!-- Course Categories Section -->
+    <section id="course-categories" class="course-categories section light-background" style="padding-top: 58px;">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Courses now available</h2>
+
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row g-4">
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+            <a href="courses.html" class="topic-tile topic-tech">
+              <div class="tile-icon">
+                <i class="bi bi-laptop"></i>
+              </div>
+              <div class="tile-body">
+                <h5>White Card Course Sydney</h5>
+                <span class="tile-meta">(CPCWHS1001)</span>
+              </div>
+              <div class="tile-arrow">
+                <i class="bi bi-arrow-right"></i>
+              </div>
+            </a>
+          </div><!-- End Topic Tile -->
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="150">
+            <a href="courses.html" class="topic-tile topic-business">
+              <div class="tile-icon">
+                <i class="bi bi-briefcase"></i>
+              </div>
+              <div class="tile-body">
+                <h5>Working at Heights Courses Sydney</h5>
+                <span class="tile-meta">(RIIWHS204E)</span>
+              </div>
+              <div class="tile-arrow">
+                <i class="bi bi-arrow-right"></i>
+              </div>
+            </a>
+          </div><!-- End Topic Tile -->
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+            <a href="courses.html" class="topic-tile topic-design">
+              <div class="tile-icon">
+                <i class="bi bi-palette"></i>
+              </div>
+              <div class="tile-body">
+                <h5>Confined Spaces Training</h5>
+                <span class="tile-meta">(Rll WHS 202E)</span>
+              </div>
+              <div class="tile-arrow">
+                <i class="bi bi-arrow-right"></i>
+              </div>
+            </a>
+          </div><!-- End Topic Tile -->
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="250">
+            <a href="courses.html" class="topic-tile topic-health">
+              <div class="tile-icon">
+                <i class="bi bi-heart-pulse"></i>
+              </div>
+              <div class="tile-body">
+                <h5>First Aid Courses</h5>
+                <span class="tile-meta">Provide First Aid (HLTAID011)</span>
+              </div>
+              <div class="tile-arrow">
+                <i class="bi bi-arrow-right"></i>
+              </div>
+            </a>
+          </div><!-- End Topic Tile -->
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+            <a href="courses.html" class="topic-tile topic-language">
+              <div class="tile-icon">
+                <i class="bi bi-globe"></i>
+              </div>
+              <div class="tile-body">
+                <h5>Fire Safety Training Courses</h5><span class="tile-meta">(PUAFER005)</span>
+              </div>
+              <div class="tile-arrow">
+                <i class="bi bi-arrow-right"></i>
+              </div>
+            </a>
+          </div><!-- End Topic Tile -->
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="350">
+            <a href="courses.html" class="topic-tile topic-science">
+              <div class="tile-icon">
+                <i class="bi bi-diagram-3"></i>
+              </div>
+              <div class="tile-body">
+                <h5>Emergency Evacuation Procedures Marshal</h5><span class="tile-meta">(PUAFER005)</span>
+              </div>
+              <div class="tile-arrow">
+                <i class="bi bi-arrow-right"></i>
+              </div>
+            </a>
+          </div><!-- End Topic Tile -->
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+            <a href="courses.html" class="topic-tile topic-marketing">
+              <div class="tile-icon">
+                <i class="bi bi-megaphone"></i>
+              </div>
+              <div class="tile-body">
+                <h5>Scaffolding Erect and Dismantle Safely</h5>
+                <span class="tile-meta">(CPCCLSF2001)</span>
+              </div>
+              <div class="tile-arrow">
+                <i class="bi bi-arrow-right"></i>
+              </div>
+            </a>
+          </div><!-- End Topic Tile -->
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="150">
+            <a href="courses.html" class="topic-tile topic-finance">
+              <div class="tile-icon">
+                <i class="bi bi-graph-up-arrow"></i>
+              </div>
+              <div class="tile-body">
+                <h5>Elevated Work Platforms (EWP)</h5>
+                <span class="tile-meta">(RIIHAN301E)</span>
+              </div>
+              <div class="tile-arrow">
+                <i class="bi bi-arrow-right"></i>
+              </div>
+            </a>
+          </div><!-- End Topic Tile -->
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+            <a href="courses.html" class="topic-tile topic-photography">
+              <div class="tile-icon">
+                <i class="bi bi-camera"></i>
+              </div>
+              <div class="tile-body">
+                <h5>Forklift License Training</h5>
+                <span class="tile-meta">(TLILIC0003)</span>
+              </div>
+              <div class="tile-arrow">
+                <i class="bi bi-arrow-right"></i>
+              </div>
+            </a>
+          </div><!-- End Topic Tile -->
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="250">
+            <a href="courses.html" class="topic-tile topic-music">
+              <div class="tile-icon">
+                <i class="bi bi-music-note-beamed"></i>
+              </div>
+              <div class="tile-body">
+                <h5>Overhead Cranes Training Licence Permit</h5>
+                <span class="tile-meta">(TLILIC0016)</span>
+              </div>
+              <div class="tile-arrow">
+                <i class="bi bi-arrow-right"></i>
+              </div>
+            </a>
+          </div><!-- End Topic Tile -->
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+            <a href="courses.html" class="topic-tile topic-engineering">
+              <div class="tile-icon">
+                <i class="bi bi-gear"></i>
+              </div>
+              <div class="tile-body">
+                <h5>Truck Mounted Cranes Training Licence Peremit</h5>
+                <span class="tile-meta">(CPCCCM3002 ) AND (RIIHAN307E)</span>
+              </div>
+              <div class="tile-arrow">
+                <i class="bi bi-arrow-right"></i>
+              </div>
+            </a>
+          </div><!-- End Topic Tile -->
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="350">
+            <a href="courses.html" class="topic-tile topic-law">
+              <div class="tile-icon">
+                <i class="bi bi-journal-text"></i>
+              </div>
+              <div class="tile-body">
+                <h5>Risk Assessment Training Courses</h5>
+                <span class="tile-meta">(RIIRIS201E)</span>
+              </div>
+              <div class="tile-arrow">
+                <i class="bi bi-arrow-right"></i>
+              </div>
+            </a>
+          </div><!-- End Topic Tile -->
+
+        </div>
+
+      </div>
+
+    </section><!-- /Course Categories Section -->
+
+    <!-- Why Us Section -->
+    <section id="why-us" class="why-us section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Why you should get your safety tickets with our experts’ training courses</h2>
+
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <!-- Hero Section -->
+        <div class="hero-section" data-aos="fade-up" data-aos-delay="200">
+          <div class="row g-4 align-items-center">
+
+            <div class="col-lg-6">
+              <div class="hero-content">
+                <span class="hero-badge">Choose Excellence</span>
+                <h2>Discover Why Millions Trust Our Training</h2>
+                <p class="hero-description">Completing a program can increase your knowledge and lead to better safety outcomes, but we understand the importance of demonstrable results. That’s why our courses are accredited, so if you’re on a worksite or just refreshing your skills, there is evidence you have completed a course. This ensures that whether you are a contractor entering a new worksite or attempting to get a promotion internally, you have the qualifications to make the jump. Whether you need your ticket in confined space training, first aid, heights safety training or fire and emergency training in Sydney we design solutions that suit your individual needs.</p>
+
+                <div class="stats-grid">
+                  <div class="stat-item">
+                    <div class="stat-number">15K+</div>
+                    <div class="stat-label">Happy Travelers</div>
+                  </div>
+                  <div class="stat-item">
+                    <div class="stat-number">200+</div>
+                    <div class="stat-label">Destinations</div>
+                  </div>
+                  <div class="stat-item">
+                    <div class="stat-number">4.9</div>
+                    <div class="stat-label">Rating Score</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-6">
+              <div class="hero-visual">
+                <div class="primary-image-container">
+                  <img src="assets/img/uploads/forklift.png" alt="Amazing Travel Experience" class="img-fluid">
+                  <div class="experience-badge">
+                    <div class="badge-icon">
+                      <i class="bi bi-trophy-fill"></i>
+                    </div>
+                    <div class="badge-info">
+                      <span class="years">14+</span>
+                      <span class="text">Years Experience</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="secondary-images">
+                  <div class="image-card">
+                    <img src="assets/img/uploads/steve.png" alt="Adventure" class="img-fluid">
+                  </div>
+                  <div class="image-card">
+                    <img src="assets/img/uploads/lorna.png" alt="Beautiful Destination" class="img-fluid">
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div><!-- End Hero Section -->
+
+        <!-- Benefits Grid -->
+        <div class="benefits-section" data-aos="fade-up" data-aos-delay="400">
+          <div class="benefits-header">
+            <span class="section-tag">Our Advantages</span>
+            <h3>What Sets Us Apart from Others</h3>
+          </div>
+
+          <div class="benefits-grid">
+            <div class="row g-4">
+
+              <div class="col-lg-6" data-aos="slide-up" data-aos-delay="500">
+                <div class="benefit-card">
+                  <div class="benefit-icon">
+                    <i class="bi bi-shield-check"></i>
+                  </div>
+                  <div class="benefit-content">
+                    <h4>Guaranteed Safety</h4>
+                    <p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium totam rem.</p>
+                    <div class="benefit-features">
+                      <span class="feature-tag">24/7 Support</span>
+                      <span class="feature-tag">Insurance Covered</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-lg-6" data-aos="slide-up" data-aos-delay="550">
+                <div class="benefit-card">
+                  <div class="benefit-icon">
+                    <i class="bi bi-currency-dollar"></i>
+                  </div>
+                  <div class="benefit-content">
+                    <h4>Best Price Guarantee</h4>
+                    <p>At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti.</p>
+                    <div class="benefit-features">
+                      <span class="feature-tag">No Hidden Fees</span>
+                      <span class="feature-tag">Price Match</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-lg-6" data-aos="slide-up" data-aos-delay="600">
+                <div class="benefit-card">
+                  <div class="benefit-icon">
+                    <i class="bi bi-people-fill"></i>
+                  </div>
+                  <div class="benefit-content">
+                    <h4>Expert Courses</h4>
+                    <p>Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est.</p>
+                    <div class="benefit-features">
+                      <span class="feature-tag">Certified Guides</span>
+                      <span class="feature-tag">Local Knowledge</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-lg-6" data-aos="slide-up" data-aos-delay="650">
+                <div class="benefit-card">
+                  <div class="benefit-icon">
+                    <i class="bi bi-gear-fill"></i>
+                  </div>
+                  <div class="benefit-content">
+                    <h4>Flexible Customization</h4>
+                    <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+                    <div class="benefit-features">
+                      <span class="feature-tag">Custom Tours</span>
+                      <span class="feature-tag">Easy Changes</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div><!-- End Benefits Section -->
+
+      </div>
+
+    </section><!-- /Why Us Section -->
+
+  </main>
+
+  <footer id="footer" class="footer dark-background">
+
+    <div class="container footer-top">
+      <div class="row gy-4">
+        <div class="col-lg-3 col-md-6 footer-info">
+          <a href="index.html" class="logo d-flex align-items-center mb-4">
+            <span class="sitename">Heights &amp; Safety</span>
+          </a>
+          <p>ABN: 3318 499 0911
+            RTO #12 581&nbsp;<br>Contact: 0476078164 (+61) (Marilyn)&nbsp;<br>Email: steve@HeightsAndSafety.com
+            Lorna@HeightsAndSafety.com</p>
+
+          <div class="social-links d-flex mt-4">
+            <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" aria-label="TikTok"><i class="bi bi-tiktok"></i></a>
+            <a href="#" aria-label="Pinterest"><i class="bi bi-pinterest"></i></a>
+          </div>
+        </div>
+
+        <div class="col-lg-2 col-md-6 footer-links">
+          <h4>Courses</h4>
+          <ul>
+            <li><a href="category.html">White Card Course</a></li>
+            <li><a href="category.html">Working at Heights Course</a></li>
+            <li><a href="category.html">Confined Spaces Training</a></li>
+            <li><a href="category.html">First Aid Course</a></li>
+            <li><a href="category.html">Fire Safety Training</a></li>
+            <li><a href="category.html">Emergency Evacuation</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-2 col-md-6 footer-links">
+          <h4>More Courses</h4>
+          <ul>
+            <li>Scaffolding Erect Course</li>
+            <li><a href="faq.html">Elevated Work Platforms</a></li>
+            <li><a href="shiping-info.html">Forklift Licence Training</a></li>
+            <li><a href="#">Overhead Cranes Training</a></li>
+            <li>Truck Mounted Cranes Training</li>
+            <li>Risk Assessment Training</li>
+          </ul>
+        </div>
+
+        <div class="col-lg-2 col-md-6 footer-links">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li>Training Steps</li>
+            <li><a href="blog.html">Blog</a></li>
+            <li>Locations</li>
+            <li><a href="about.html">Contact Us</a></li>
+            <li>Why Us</li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3 col-md-6">
+          <div class="footer-newsletter">
+            <h4>Stay Updated</h4>
+            <p>Subscribe to our newsletter for exclusive offers, new arrivals, and fashion tips.</p>
+            <form action="forms/newsletter.php" method="post" class="php-email-form">
+              <div class="position-relative">
+                <input type="email" name="email" placeholder="Your Email" required="">
+                <button type="submit" class="btn-subscribe"><i class="bi bi-arrow-right"></i></button>
+              </div>
+              <div class="loading">Loading</div>
+              <div class="error-message"></div>
+              <div class="sent-message">Your subscription request has been sent. Thank you!</div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-middle py-4">
+      <div class="row gy-4 align-items-center">
+        <div class="col-md-6">
+          <div class="payment-methods">
+            <h5>Payment Methods</h5>
+            <div class="payment-icons">
+              <i class="bi bi-credit-card" aria-label="Credit Card"></i>
+              <i class="bi bi-paypal" aria-label="PayPal"></i>
+              <i class="bi bi-apple" aria-label="Apple Pay"></i>
+              <i class="bi bi-google" aria-label="Google Pay"></i>
+              <i class="bi bi-shop" aria-label="Shop Pay"></i>
+              <i class="bi bi-bank" aria-label="Bank Transfer"></i>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="trust-badges">
+            <h5>Trusted By</h5>
+            <div class="badge-icons">
+              <i class="bi bi-patch-check-fill" aria-label="Verified"></i>
+              <i class="bi bi-shield-check" aria-label="Secure"></i>
+              <i class="bi bi-award" aria-label="Award"></i>
+              <i class="bi bi-hand-thumbs-up" aria-label="Satisfaction Guaranteed"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <div class="row gy-3">
+        <div class="col-md-6 order-2 order-md-1">
+          <div class="copyright">
+            <p>© <span>Copyright</span> <strong class="sitename">Heights &amp; Safety</strong>&nbsp;2026. All Rights Reserved.</p>
+          </div>
+
+        </div>
+        <div class="col-md-6 order-1 order-md-2">
+          <div class="legal-links">
+            <a href="tos.html">Terms of Service</a>
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="privacy.html">Cookies</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>

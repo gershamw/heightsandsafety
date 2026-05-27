@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Blog - Heights Safety</title>
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+
+  <!-- Favicons -->
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&family=Nunito:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+
+</head>
+
+<body class="blog-page">
+
+  <header id="header" class="header sticky-top">
+
+    <!-- Upper Header -->
+    <div class="upper-header">
+      <div class="container-fluid container-xl">
+        <div class="d-flex align-items-center justify-content-between">
+
+          <!-- Logo (Centered) -->
+          <a href="index.html" class="logo d-flex align-items-center">
+            <!-- Uncomment the line below if you also wish to use an image logo -->
+            <!-- <img src="assets/img/logo.webp" alt=""> -->
+            <h1 class="sitename">Heights &amp; Safety</h1>
+          </a>
+
+          <!-- Action Icons (Right) -->
+          <div class="header-icons d-flex align-items-center">
+
+            <!-- Mobile Search Toggle -->
+            <button class="icon-btn mobile-search-toggle d-lg-none" type="button" data-bs-toggle="collapse" data-bs-target="#mobileSearch" aria-expanded="false" aria-controls="mobileSearch">
+              <i class="bi bi-search"></i>
+            </button>
+
+            <!-- Account Dropdown -->
+            <div class="dropdown account-dropdown">
+              <button class="icon-btn" data-bs-toggle="dropdown" aria-label="Account">
+                <i class="bi bi-person-circle"></i>
+              </button>
+              <div class="dropdown-menu account-panel">
+                <div class="account-panel-top">
+                  <div class="avatar-circle">
+                    <i class="bi bi-person"></i>
+                  </div>
+                  <h6>Welcome!</h6>
+                  <p>Sign in to access your account</p>
+                  <div class="account-auth-btns">
+                    <a href="login.html" class="btn btn-auth-primary">Sign In</a>
+                    <a href="register.html" class="btn btn-auth-secondary">Register</a>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+
+            <!-- Mobile Navigation Toggle -->
+            <i class="mobile-nav-toggle d-xl-none bi bi-list me-0"></i>
+
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Search Row -->
+    <div class="search-row d-none d-lg-block">
+      <div class="container-fluid container-xl">
+        <form class="search-form-row">
+          <i class="bi bi-search search-icon"></i>
+          <input type="text" class="search-field" placeholder="What are you looking for today?">
+          <button class="search-btn" type="submit">Search</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Navigation -->
+    <div class="header-nav">
+      <div class="container-fluid container-xl position-relative">
+        <nav id="navmenu" class="navmenu">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li class="dropdown extended-dropdown-1"><a href="courses.html"><span>Courses</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+              <ul>
+                <li><a href="#">
+                    <div class="icon-wrapper bg-blue"><i class="bi bi-house-door"></i></div><span>White Card Course</span>
+                  </a></li>
+                <li><a href="#">
+                    <div class="icon-wrapper bg-purple"><i class="bi bi-person"></i></div><span>Working at Heights Course</span>
+                  </a></li>
+                <li><a href="#">
+                    <div class="icon-wrapper bg-orange"><i class="bi bi-gear"></i></div><span>Confined Spaces Training</span>
+                  </a></li>
+                <li><a href="#">
+                    <div class="icon-wrapper bg-green"><i class="bi bi-bell"></i></div><span>First Aid Course</span>
+                  </a></li>
+                <li><a href="#">
+                    <div class="icon-wrapper bg-red"><i class="bi bi-shield-check"></i></div><span>Fire Safety Training</span>
+                  </a></li>
+                <li><a href="#">
+                    <div class="icon-wrapper bg-teal"><i class="bi bi-credit-card"></i></div><span>Emergency Evacuation</span>
+                  </a></li>
+              </ul>
+            </li>
+            <li class="dropdown extended-dropdown-1"><a href="courses.html"><span>More Courses</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+              <ul>
+                <li><a href="#">
+                    <div class="icon-wrapper bg-blue"><i class="bi bi-house-door"></i></div><span>Scaffolding Erect and Dismantle Safely</span>
+                  </a></li>
+                <li><a href="#">
+                    <div class="icon-wrapper bg-purple"><i class="bi bi-person"></i></div><span>Elevated Work Platform</span>
+                  </a></li>
+                <li><a href="#">
+                    <div class="icon-wrapper bg-orange"><i class="bi bi-gear"></i></div><span>Forklift Licence Training</span>
+                  </a></li>
+                <li><a href="#">
+                    <div class="icon-wrapper bg-green"><i class="bi bi-bell"></i></div><span>Overhead Cranes Training Licence Permit</span>
+                  </a></li>
+                <li><a href="#">
+                    <div class="icon-wrapper bg-red"><i class="bi bi-shield-check"></i></div><span>Truck Mounted Cranes Training Licence Permit</span>
+                  </a></li>
+                <li><a href="#">
+                    <div class="icon-wrapper bg-teal"><i class="bi bi-credit-card"></i></div><span>Risk Assessment Training Course</span>
+                  </a></li>
+              </ul>
+            </li>
+            <li><a href="blog.html" class="active">Blog</a></li>
+            <li><a href="enroll.html">Enrolment</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="terms.html">Terms</a></li>
+
+            <li class="products-megamenu-1"><a href="#"><span></span></a>
+
+            </li>
+          </ul>
+          <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+        </nav>
+      </div>
+    </div>
+
+    <!-- Mobile Search Form -->
+    <div class="collapse" id="mobileSearch">
+      <div class="container-fluid container-xl">
+        <form class="mobile-search-form">
+          <div class="input-group">
+            <input type="text" class="form-control" placeholder="Search products...">
+            <button class="btn" type="submit" aria-label="Search">
+              <i class="bi bi-search"></i>
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+  </header>
+
+  <main class="main">
+
+    <!-- Page Title -->
+    <div class="page-title position-relative">
+      <div class="heading">
+        <div class="container">
+          <div class="row d-flex justify-content-center text-center">
+            <div class="col-lg-8">
+              <h1 class="heading-title">Blog</h1>
+
+            </div>
+          </div>
+        </div>
+      </div>
+      <nav class="breadcrumbs">
+        <div class="container">
+          <ol>
+            <li><a href="index.html">Home</a></li>
+            <li class="current">Blog</li>
+          </ol>
+        </div>
+      </nav>
+    </div><!-- End Page Title -->
+
+    <!-- Courses Events Section -->
+    <section id="courses-events" class="courses-events section">
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <!-- Filter Bar -->
+        <div class="filter-bar" data-aos="fade-down" data-aos-delay="150">
+          <div class="row g-3 align-items-end">
+            <div class="col-lg-4 col-md-6">
+              <div class="search-box">
+                <i class="bi bi-search"></i>
+                <input type="text" class="form-control" placeholder="Find your next event...">
+              </div>
+            </div>
+            <div class="col-lg-2 col-md-6">
+              <select class="form-select">
+                <option value="">All Categories</option>
+                <option value="webinar">Webinar</option>
+                <option value="workshop">Workshop</option>
+                <option value="conference">Conference</option>
+                <option value="masterclass">Masterclass</option>
+              </select>
+            </div>
+            <div class="col-lg-2 col-md-4">
+              <select class="form-select">
+                <option value="">Any Date</option>
+                <option value="today">Today</option>
+                <option value="week">This Week</option>
+                <option value="month">This Month</option>
+                <option value="quarter">Next 3 Months</option>
+              </select>
+            </div>
+            <div class="col-lg-2 col-md-4">
+              <select class="form-select">
+                <option value="">Any Price</option>
+                <option value="free">Free</option>
+                <option value="paid">Paid</option>
+              </select>
+            </div>
+            <div class="col-lg-2 col-md-4">
+              <button class="btn apply-btn w-100">Apply Filters</button>
+            </div>
+          </div>
+        </div><!-- End Filter Bar -->
+
+        <!-- Events Grid -->
+        <div class="row gy-4 mt-2">
+
+          <!-- Event Card -->
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+            <article class="event-card">
+              <div class="card-img-wrap">
+                <img src="assets/img/uploads/workingatheights2.jpg" class="img-fluid" alt="Event Image">
+                <div class="date-stamp">
+                  <span class="day">15</span>
+                  <span class="month">Dec</span>
+                </div>
+                <span class="category-tag">Workshop</span>
+              </div>
+              <div class="card-body">
+                <div class="meta-row">
+                  <span><i class="bi bi-clock"></i> 2:00 PM - 4:00 PM</span>
+                  <span><i class="bi bi-geo-alt"></i> Online Webinar</span>
+                </div>
+                <h3 class="card-heading">
+                  <a href="#">Exploring Modern Data Analytics Approaches</a>
+                </h3>
+                <p class="card-text">Praesent sapien massa, convallis a pellentesque nec, egestas non nisi. Curabitur aliquet quam id dui posuere blandit.</p>
+                <div class="card-bottom">
+                  <div class="speaker">
+                    <img src="assets/img/person/person-f-8.webp" alt="Speaker" class="speaker-img">
+                    <div class="speaker-info">
+                      <span class="speaker-name">Dr. Laura Mitchell</span>
+                      <span class="speaker-role">Data Expert</span>
+                    </div>
+                  </div>
+                  <div class="cost">
+                    <span class="amount">$49</span>
+                  </div>
+                </div>
+                <div class="card-actions">
+                  <a href="#" class="btn action-primary">Enroll Now</a>
+                  <a href="#" class="btn action-ghost">Explore <i class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </article>
+          </div><!-- End Event Card -->
+
+          <!-- Event Card -->
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+            <article class="event-card featured">
+              <div class="card-img-wrap">
+                <img src="assets/img/uploads/emergencyevacuation.jpg" class="img-fluid" alt="Event Image">
+                <div class="date-stamp">
+                  <span class="day">22</span>
+                  <span class="month">Dec</span>
+                </div>
+                <span class="category-tag">Masterclass</span>
+              </div>
+              <div class="card-body">
+                <div class="meta-row">
+                  <span><i class="bi bi-clock"></i> 6:00 PM - 8:30 PM</span>
+                  <span><i class="bi bi-geo-alt"></i> Hybrid Session</span>
+                </div>
+                <h3 class="card-heading">
+                  <a href="#">Introduction to AI and Automation Systems</a>
+                </h3>
+                <p class="card-text">Vivamus suscipit tortor eget felis porttitor volutpat. Nulla quis lorem ut libero malesuada feugiat curabitur arcu erat.</p>
+                <div class="card-bottom">
+                  <div class="speaker">
+                    <img src="assets/img/person/person-m-12.webp" alt="Speaker" class="speaker-img">
+                    <div class="speaker-info">
+                      <span class="speaker-name">Prof. David Liu</span>
+                      <span class="speaker-role">AI Researcher</span>
+                    </div>
+                  </div>
+                  <div class="cost">
+                    <span class="amount free">Free</span>
+                  </div>
+                </div>
+                <div class="card-actions">
+                  <a href="#" class="btn action-primary">Enroll Now</a>
+                  <a href="#" class="btn action-ghost">Explore <i class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </article>
+          </div><!-- End Event Card -->
+
+          <!-- Event Card -->
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="400">
+            <article class="event-card">
+              <div class="card-img-wrap">
+                <img src="assets/img/uploads/firesafety.jpg" class="img-fluid" alt="Event Image">
+                <div class="date-stamp">
+                  <span class="day">28</span>
+                  <span class="month">Dec</span>
+                </div>
+                <span class="category-tag">Summit</span>
+              </div>
+              <div class="card-body">
+                <div class="meta-row">
+                  <span><i class="bi bi-clock"></i> 10:00 AM - 12:00 PM</span>
+                  <span><i class="bi bi-geo-alt"></i> Virtual Platform</span>
+                </div>
+                <h3 class="card-heading">
+                  <a href="#">Building Digital Products from Scratch</a>
+                </h3>
+                <p class="card-text">Nulla facilisi morbi tempus iaculis urna id volutpat lacus laoreet non curabitur gravida arcu ac tortor dignissim.</p>
+                <div class="card-bottom">
+                  <div class="speaker">
+                    <img src="assets/img/person/person-f-3.webp" alt="Speaker" class="speaker-img">
+                    <div class="speaker-info">
+                      <span class="speaker-name">Angela Rivera</span>
+                      <span class="speaker-role">Product Lead</span>
+                    </div>
+                  </div>
+                  <div class="cost">
+                    <span class="amount">$75</span>
+                  </div>
+                </div>
+                <div class="card-actions">
+                  <a href="#" class="btn action-primary">Enroll Now</a>
+                  <a href="#" class="btn action-ghost">Explore <i class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </article>
+          </div><!-- End Event Card -->
+
+        </div><!-- End Events Grid -->
+
+        <!-- Pagination -->
+        <nav class="page-nav" data-aos="fade-up" data-aos-delay="200">
+          <ul class="pagination justify-content-center">
+            <li class="page-item disabled">
+              <a class="page-link" href="#"><i class="bi bi-chevron-left"></i></a>
+            </li>
+            <li class="page-item active">
+              <a class="page-link" href="#">1</a>
+            </li>
+            <li class="page-item">
+              <a class="page-link" href="#">2</a>
+            </li>
+            <li class="page-item">
+              <a class="page-link" href="#">3</a>
+            </li>
+            <li class="page-item">
+              <a class="page-link" href="#"><i class="bi bi-chevron-right"></i></a>
+            </li>
+          </ul>
+        </nav>
+
+        <!-- Upcoming Events Strip -->
+        <div class="upcoming-strip" data-aos="fade-up" data-aos-delay="200">
+          <div class="strip-header">
+            <h4 class="strip-title">Coming Up Next</h4>
+            <a href="#" class="view-all-link">View All <i class="bi bi-arrow-right"></i></a>
+          </div>
+          <div class="row g-4">
+
+            <div class="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-delay="250">
+              <div class="mini-event">
+                <div class="mini-date">
+                  <span class="day">18</span>
+                  <span class="month">Dec</span>
+                </div>
+                <div class="mini-details">
+                  <h5><a href="#">Python Scripting Intensive Course</a></h5>
+                  <div class="mini-meta">
+                    <span class="mini-time"><i class="bi bi-clock"></i> 3:00 PM</span>
+                    <span class="mini-price">$95</span>
+                  </div>
+                </div>
+                <div class="mini-arrow">
+                  <i class="bi bi-arrow-right"></i>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-delay="350">
+              <div class="mini-event">
+                <div class="mini-date">
+                  <span class="day">25</span>
+                  <span class="month">Dec</span>
+                </div>
+                <div class="mini-details">
+                  <h5><a href="#">Growth Marketing Playbook Session</a></h5>
+                  <div class="mini-meta">
+                    <span class="mini-time"><i class="bi bi-clock"></i> 7:00 PM</span>
+                    <span class="mini-price free">Free</span>
+                  </div>
+                </div>
+                <div class="mini-arrow">
+                  <i class="bi bi-arrow-right"></i>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-delay="450">
+              <div class="mini-event">
+                <div class="mini-date">
+                  <span class="day">02</span>
+                  <span class="month">Jan</span>
+                </div>
+                <div class="mini-details">
+                  <h5><a href="#">User Experience Design Essentials</a></h5>
+                  <div class="mini-meta">
+                    <span class="mini-time"><i class="bi bi-clock"></i> 1:00 PM</span>
+                    <span class="mini-price">$125</span>
+                  </div>
+                </div>
+                <div class="mini-arrow">
+                  <i class="bi bi-arrow-right"></i>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div><!-- End Upcoming Events Strip -->
+
+        <!-- Newsletter Banner -->
+        <div class="newsletter-banner" data-aos="fade-up" data-aos-delay="200">
+          <div class="row align-items-center">
+            <div class="col-lg-5">
+              <div class="newsletter-content">
+                <span class="newsletter-label"><i class="bi bi-envelope-heart"></i> Stay in the Loop</span>
+                <h4>Never Miss an Upcoming Event or Course Launch</h4>
+                <p>Pellentesque in ipsum id orci porta dapibus. Proin eget tortor risus curabitur non nulla sit amet.</p>
+              </div>
+            </div>
+            <div class="col-lg-7">
+              <form action="forms/newsletter.php" method="post" class="php-email-form newsletter-form">
+                <div class="input-group">
+                  <input type="email" name="email" placeholder="Enter your email address" required="">
+                  <button type="submit">Subscribe Now</button>
+                </div>
+                <div class="loading">Loading</div>
+                <div class="error-message"></div>
+                <div class="sent-message">Your subscription request has been sent. Thank you!</div>
+              </form>
+            </div>
+          </div>
+        </div><!-- End Newsletter Banner -->
+
+      </div>
+
+    </section><!-- /Courses Events Section -->
+
+  </main>
+
+  <footer id="footer" class="footer dark-background">
+
+    <div class="container footer-top">
+      <div class="row gy-4">
+        <div class="col-lg-3 col-md-6 footer-info">
+          <a href="index.html" class="logo d-flex align-items-center mb-4">
+            <span class="sitename">Heights &amp; Safety</span>
+          </a>
+          <p>ABN: 3318 499 0911
+            RTO #12 581&nbsp;<br>Contact: 0476078164 (+61) (Marilyn)&nbsp;<br>Email: steve@HeightsAndSafety.com
+            Lorna@HeightsAndSafety.com</p>
+
+          <div class="social-links d-flex mt-4">
+            <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" aria-label="TikTok"><i class="bi bi-tiktok"></i></a>
+            <a href="#" aria-label="Pinterest"><i class="bi bi-pinterest"></i></a>
+          </div>
+        </div>
+
+        <div class="col-lg-2 col-md-6 footer-links">
+          <h4>Courses</h4>
+          <ul>
+            <li><a href="category.html">White Card Course</a></li>
+            <li><a href="category.html">Working at Heights Course</a></li>
+            <li><a href="category.html">Confined Spaces Training</a></li>
+            <li><a href="category.html">First Aid Course</a></li>
+            <li><a href="category.html">Fire Safety Training</a></li>
+            <li><a href="category.html">Emergency Evacuation</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-2 col-md-6 footer-links">
+          <h4>More Courses</h4>
+          <ul>
+            <li>Scaffolding Erect Course</li>
+            <li><a href="faq.html">Elevated Work Platforms</a></li>
+            <li><a href="shiping-info.html">Forklift Licence Training</a></li>
+            <li><a href="#">Overhead Cranes Training</a></li>
+            <li>Truck Mounted Cranes Training</li>
+            <li>Risk Assessment Training</li>
+          </ul>
+        </div>
+
+        <div class="col-lg-2 col-md-6 footer-links">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li>Training Steps</li>
+            <li><a href="blog.html">Blog</a></li>
+            <li>Locations</li>
+            <li><a href="about.html">Contact Us</a></li>
+            <li>Why Us</li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3 col-md-6">
+          <div class="footer-newsletter">
+            <h4>Stay Updated</h4>
+            <p>Subscribe to our newsletter for exclusive offers, new arrivals, and fashion tips.</p>
+            <form action="forms/newsletter.php" method="post" class="php-email-form">
+              <div class="position-relative">
+                <input type="email" name="email" placeholder="Your Email" required="">
+                <button type="submit" class="btn-subscribe"><i class="bi bi-arrow-right"></i></button>
+              </div>
+              <div class="loading">Loading</div>
+              <div class="error-message"></div>
+              <div class="sent-message">Your subscription request has been sent. Thank you!</div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-middle py-4">
+      <div class="row gy-4 align-items-center">
+        <div class="col-md-6">
+          <div class="payment-methods">
+            <h5>Payment Methods</h5>
+            <div class="payment-icons">
+              <i class="bi bi-credit-card" aria-label="Credit Card"></i>
+              <i class="bi bi-paypal" aria-label="PayPal"></i>
+              <i class="bi bi-apple" aria-label="Apple Pay"></i>
+              <i class="bi bi-google" aria-label="Google Pay"></i>
+              <i class="bi bi-shop" aria-label="Shop Pay"></i>
+              <i class="bi bi-bank" aria-label="Bank Transfer"></i>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="trust-badges">
+            <h5>Trusted By</h5>
+            <div class="badge-icons">
+              <i class="bi bi-patch-check-fill" aria-label="Verified"></i>
+              <i class="bi bi-shield-check" aria-label="Secure"></i>
+              <i class="bi bi-award" aria-label="Award"></i>
+              <i class="bi bi-hand-thumbs-up" aria-label="Satisfaction Guaranteed"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <div class="row gy-3">
+        <div class="col-md-6 order-2 order-md-1">
+          <div class="copyright">
+            <p>© <span>Copyright</span> <strong class="sitename">Heights &amp; Safety</strong>&nbsp;2026. All Rights Reserved.</p>
+          </div>
+
+        </div>
+        <div class="col-md-6 order-1 order-md-2">
+          <div class="legal-links">
+            <a href="tos.html">Terms of Service</a>
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="privacy.html">Cookies</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>
