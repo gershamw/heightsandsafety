@@ -1,0 +1,168 @@
+// main: ../main.scss
+/*--------------------------------------------------------------
+# Steps 2 Section
+--------------------------------------------------------------*/
+.steps-2 {
+  padding-top: 136px;
+  padding-bottom: 1px;
+
+  .steps-grid {
+    padding: 16px 0;
+  }
+
+  .step-panel {
+    height: 100%;
+    background: var(--surface-color);
+    border: 1px solid color-mix(in srgb, var(--default-color) 12%, transparent);
+    border-radius: 8px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    transition: all 0.2s ease;
+
+    &:hover {
+      border-color: color-mix(in srgb, var(--default-color) 24%, transparent);
+      box-shadow: 0 4px 12px color-mix(in srgb, var(--default-color) 8%, transparent);
+    }
+
+    &.active {
+      border-color: var(--accent-color);
+      background: color-mix(in srgb, var(--accent-color) 3%, var(--surface-color));
+
+      .step-number {
+        background: var(--accent-color);
+        color: var(--contrast-color);
+        border-color: var(--accent-color);
+      }
+
+      .step-icon i {
+        color: var(--accent-color);
+      }
+
+      .step-tag {
+        background: color-mix(in srgb, var(--accent-color) 10%, transparent);
+        color: var(--accent-color);
+        border-color: color-mix(in srgb, var(--accent-color) 30%, transparent);
+      }
+
+      &:hover {
+        border-color: var(--accent-color);
+        box-shadow: 0 4px 12px color-mix(in srgb, var(--accent-color) 12%, transparent);
+      }
+    }
+  }
+
+  .step-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 24px;
+  }
+
+  .step-number {
+    flex-shrink: 0;
+    width: 40px;
+    height: 40px;
+    border-radius: 8px;
+    border: 1px solid color-mix(in srgb, var(--default-color) 20%, transparent);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--heading-color);
+    background: var(--surface-color);
+    font-family: var(--heading-font);
+    letter-spacing: -0.01em;
+    transition: all 0.2s ease;
+  }
+
+  .step-line {
+    flex: 1;
+    height: 1px;
+    background: color-mix(in srgb, var(--default-color) 10%, transparent);
+  }
+
+  .step-body {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .step-icon {
+    margin-bottom: 16px;
+
+    i {
+      font-size: 24px;
+      color: color-mix(in srgb, var(--default-color) 50%, transparent);
+      transition: color 0.2s ease;
+    }
+  }
+
+  .step-panel:hover .step-icon i {
+    color: var(--accent-color);
+  }
+
+  .step-body {
+    h3 {
+      font-size: 18px;
+      font-weight: 600;
+      margin-bottom: 8px;
+      color: var(--heading-color);
+      letter-spacing: -0.01em;
+      line-height: 1.3;
+    }
+
+    p {
+      font-size: 14px;
+      line-height: 1.6;
+      color: color-mix(in srgb, var(--default-color) 70%, transparent);
+      margin-bottom: 0;
+    }
+  }
+
+  .step-footer {
+    margin-top: 24px;
+    padding-top: 16px;
+    border-top: 1px solid color-mix(in srgb, var(--default-color) 10%, transparent);
+  }
+
+  .step-tag {
+    display: inline-flex;
+    align-items: center;
+    padding: 2px 10px;
+    font-size: 12px;
+    font-weight: 500;
+    border-radius: 12px;
+    background: color-mix(in srgb, var(--default-color) 6%, transparent);
+    color: color-mix(in srgb, var(--default-color) 60%, transparent);
+    border: 1px solid color-mix(in srgb, var(--default-color) 12%, transparent);
+    letter-spacing: 0.02em;
+    transition: all 0.2s ease;
+  }
+
+  @media (max-width: 768px) {
+    .step-panel {
+      padding: 20px;
+    }
+
+    .step-body {
+      h3 {
+        font-size: 16px;
+      }
+
+      p {
+        font-size: 13px;
+      }
+    }
+
+    .step-header {
+      margin-bottom: 20px;
+    }
+
+    .step-footer {
+      margin-top: 20px;
+      padding-top: 12px;
+    }
+  }
+}

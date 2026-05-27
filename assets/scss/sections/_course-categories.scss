@@ -1,0 +1,484 @@
+// main: ../main.scss
+/*--------------------------------------------------------------
+# Course Categories Section
+--------------------------------------------------------------*/
+.course-categories {
+  .topic-tile {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 24px 28px;
+    border-radius: 16px;
+    background: var(--surface-color);
+    box-shadow: 0 4px 20px color-mix(in srgb, var(--default-color), transparent 92%);
+    text-decoration: none;
+    height: 100%;
+    transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    position: relative;
+    overflow: hidden;
+
+    &::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 4px;
+      height: 100%;
+      border-radius: 16px 0 0 16px;
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
+
+    &:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 16px 48px color-mix(in srgb, var(--default-color), transparent 85%);
+      text-decoration: none;
+
+      &::before {
+        opacity: 1;
+      }
+
+      .tile-arrow {
+        opacity: 1;
+        transform: translateX(0);
+      }
+
+      .tile-icon {
+        transform: scale(1.1);
+      }
+    }
+
+    .tile-icon {
+      width: 56px;
+      height: 56px;
+      min-width: 56px;
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: transform 0.3s ease;
+
+      i {
+        font-size: 26px;
+        color: var(--contrast-color);
+      }
+    }
+
+    .tile-body {
+      flex: 1;
+
+      h5 {
+        font-size: 17px;
+        font-weight: 700;
+        margin-bottom: 4px;
+        color: var(--heading-color);
+        line-height: 1.3;
+      }
+
+      .tile-meta {
+        font-size: 13px;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        color: color-mix(in srgb, var(--default-color), transparent 40%);
+      }
+    }
+
+    .tile-arrow {
+      width: 40px;
+      height: 40px;
+      min-width: 40px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: color-mix(in srgb, var(--default-color), transparent 92%);
+      opacity: 0;
+      transform: translateX(-8px);
+      transition: all 0.3s ease;
+
+      i {
+        font-size: 18px;
+        color: var(--heading-color);
+      }
+    }
+
+    // Tech - Blue
+    &.topic-tech {
+      .tile-icon {
+        background: linear-gradient(135deg, #3b82f6, #1d4ed8);
+      }
+
+      &::before {
+        background: #3b82f6;
+      }
+
+      &:hover .tile-arrow {
+        background: color-mix(in srgb, #3b82f6, transparent 85%);
+      }
+
+      &:hover .tile-arrow i {
+        color: #1d4ed8;
+      }
+    }
+
+    // Business - Green
+    &.topic-business {
+      .tile-icon {
+        background: linear-gradient(135deg, #10b981, #047857);
+      }
+
+      &::before {
+        background: #10b981;
+      }
+
+      &:hover .tile-arrow {
+        background: color-mix(in srgb, #10b981, transparent 85%);
+      }
+
+      &:hover .tile-arrow i {
+        color: #047857;
+      }
+    }
+
+    // Design - Purple
+    &.topic-design {
+      .tile-icon {
+        background: linear-gradient(135deg, #8b5cf6, #6d28d9);
+      }
+
+      &::before {
+        background: #8b5cf6;
+      }
+
+      &:hover .tile-arrow {
+        background: color-mix(in srgb, #8b5cf6, transparent 85%);
+      }
+
+      &:hover .tile-arrow i {
+        color: #6d28d9;
+      }
+    }
+
+    // Health - Red
+    &.topic-health {
+      .tile-icon {
+        background: linear-gradient(135deg, #ef4444, #dc2626);
+      }
+
+      &::before {
+        background: #ef4444;
+      }
+
+      &:hover .tile-arrow {
+        background: color-mix(in srgb, #ef4444, transparent 85%);
+      }
+
+      &:hover .tile-arrow i {
+        color: #dc2626;
+      }
+    }
+
+    // Language - Orange
+    &.topic-language {
+      .tile-icon {
+        background: linear-gradient(135deg, #f97316, #ea580c);
+      }
+
+      &::before {
+        background: #f97316;
+      }
+
+      &:hover .tile-arrow {
+        background: color-mix(in srgb, #f97316, transparent 85%);
+      }
+
+      &:hover .tile-arrow i {
+        color: #ea580c;
+      }
+    }
+
+    // Science - Cyan
+    &.topic-science {
+      .tile-icon {
+        background: linear-gradient(135deg, #06b6d4, #0891b2);
+      }
+
+      &::before {
+        background: #06b6d4;
+      }
+
+      &:hover .tile-arrow {
+        background: color-mix(in srgb, #06b6d4, transparent 85%);
+      }
+
+      &:hover .tile-arrow i {
+        color: #0891b2;
+      }
+    }
+
+    // Marketing - Pink
+    &.topic-marketing {
+      .tile-icon {
+        background: linear-gradient(135deg, #ec4899, #db2777);
+      }
+
+      &::before {
+        background: #ec4899;
+      }
+
+      &:hover .tile-arrow {
+        background: color-mix(in srgb, #ec4899, transparent 85%);
+      }
+
+      &:hover .tile-arrow i {
+        color: #db2777;
+      }
+    }
+
+    // Finance - Emerald
+    &.topic-finance {
+      .tile-icon {
+        background: linear-gradient(135deg, #059669, #047857);
+      }
+
+      &::before {
+        background: #059669;
+      }
+
+      &:hover .tile-arrow {
+        background: color-mix(in srgb, #059669, transparent 85%);
+      }
+
+      &:hover .tile-arrow i {
+        color: #047857;
+      }
+    }
+
+    // Photography - Slate
+    &.topic-photography {
+      .tile-icon {
+        background: linear-gradient(135deg, #64748b, #475569);
+      }
+
+      &::before {
+        background: #64748b;
+      }
+
+      &:hover .tile-arrow {
+        background: color-mix(in srgb, #64748b, transparent 85%);
+      }
+
+      &:hover .tile-arrow i {
+        color: #475569;
+      }
+    }
+
+    // Music - Violet
+    &.topic-music {
+      .tile-icon {
+        background: linear-gradient(135deg, #7c3aed, #5b21b6);
+      }
+
+      &::before {
+        background: #7c3aed;
+      }
+
+      &:hover .tile-arrow {
+        background: color-mix(in srgb, #7c3aed, transparent 85%);
+      }
+
+      &:hover .tile-arrow i {
+        color: #5b21b6;
+      }
+    }
+
+    // Engineering - Gray
+    &.topic-engineering {
+      .tile-icon {
+        background: linear-gradient(135deg, #6b7280, #4b5563);
+      }
+
+      &::before {
+        background: #6b7280;
+      }
+
+      &:hover .tile-arrow {
+        background: color-mix(in srgb, #6b7280, transparent 85%);
+      }
+
+      &:hover .tile-arrow i {
+        color: #4b5563;
+      }
+    }
+
+    // Law - Amber
+    &.topic-law {
+      .tile-icon {
+        background: linear-gradient(135deg, #f59e0b, #d97706);
+      }
+
+      &::before {
+        background: #f59e0b;
+      }
+
+      &:hover .tile-arrow {
+        background: color-mix(in srgb, #f59e0b, transparent 85%);
+      }
+
+      &:hover .tile-arrow i {
+        color: #d97706;
+      }
+    }
+
+    // Culinary - Rose
+    &.topic-culinary {
+      .tile-icon {
+        background: linear-gradient(135deg, #f43f5e, #e11d48);
+      }
+
+      &::before {
+        background: #f43f5e;
+      }
+
+      &:hover .tile-arrow {
+        background: color-mix(in srgb, #f43f5e, transparent 85%);
+      }
+
+      &:hover .tile-arrow i {
+        color: #e11d48;
+      }
+    }
+
+    // Sports - Lime
+    &.topic-sports {
+      .tile-icon {
+        background: linear-gradient(135deg, #84cc16, #65a30d);
+      }
+
+      &::before {
+        background: #84cc16;
+      }
+
+      &:hover .tile-arrow {
+        background: color-mix(in srgb, #84cc16, transparent 85%);
+      }
+
+      &:hover .tile-arrow i {
+        color: #65a30d;
+      }
+    }
+
+    // Writing - Indigo
+    &.topic-writing {
+      .tile-icon {
+        background: linear-gradient(135deg, #6366f1, #4338ca);
+      }
+
+      &::before {
+        background: #6366f1;
+      }
+
+      &:hover .tile-arrow {
+        background: color-mix(in srgb, #6366f1, transparent 85%);
+      }
+
+      &:hover .tile-arrow i {
+        color: #4338ca;
+      }
+    }
+
+    // Psychology - Teal
+    &.topic-psychology {
+      .tile-icon {
+        background: linear-gradient(135deg, #14b8a6, #0d9488);
+      }
+
+      &::before {
+        background: #14b8a6;
+      }
+
+      &:hover .tile-arrow {
+        background: color-mix(in srgb, #14b8a6, transparent 85%);
+      }
+
+      &:hover .tile-arrow i {
+        color: #0d9488;
+      }
+    }
+
+    // Environment - Green
+    &.topic-environment {
+      .tile-icon {
+        background: linear-gradient(135deg, #22c55e, #16a34a);
+      }
+
+      &::before {
+        background: #22c55e;
+      }
+
+      &:hover .tile-arrow {
+        background: color-mix(in srgb, #22c55e, transparent 85%);
+      }
+
+      &:hover .tile-arrow i {
+        color: #16a34a;
+      }
+    }
+
+    // Communication - Sky
+    &.topic-communication {
+      .tile-icon {
+        background: linear-gradient(135deg, #0ea5e9, #0284c7);
+      }
+
+      &::before {
+        background: #0ea5e9;
+      }
+
+      &:hover .tile-arrow {
+        background: color-mix(in srgb, #0ea5e9, transparent 85%);
+      }
+
+      &:hover .tile-arrow i {
+        color: #0284c7;
+      }
+    }
+  }
+
+  @media (max-width: 576px) {
+    .topic-tile {
+      padding: 18px 20px;
+      gap: 16px;
+
+      .tile-icon {
+        width: 48px;
+        height: 48px;
+        min-width: 48px;
+        border-radius: 12px;
+
+        i {
+          font-size: 22px;
+        }
+      }
+
+      .tile-body {
+        h5 {
+          font-size: 15px;
+        }
+
+        .tile-meta {
+          font-size: 12px;
+        }
+      }
+
+      .tile-arrow {
+        width: 36px;
+        height: 36px;
+        min-width: 36px;
+        opacity: 1;
+        transform: translateX(0);
+      }
+    }
+  }
+}

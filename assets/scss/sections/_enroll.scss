@@ -1,0 +1,357 @@
+// main: ../main.scss
+/*--------------------------------------------------------------
+# Enroll Section
+--------------------------------------------------------------*/
+.enroll {
+  background: color-mix(in srgb, var(--accent-color), transparent 96%);
+
+  .section-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 8px 18px;
+    border-radius: 50px;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    background: color-mix(in srgb, var(--accent-color), transparent 85%);
+    color: var(--accent-color);
+    margin-bottom: 20px;
+  }
+
+  .sidebar-content {
+    .sidebar-heading {
+      font-size: 2.2rem;
+      font-weight: 800;
+      line-height: 1.2;
+      letter-spacing: -0.5px;
+      margin-bottom: 16px;
+
+      @media (max-width: 768px) {
+        font-size: 1.8rem;
+      }
+    }
+
+    .sidebar-desc {
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: color-mix(in srgb, var(--default-color), transparent 30%);
+      margin-bottom: 28px;
+    }
+  }
+
+  .sidebar-image-wrapper {
+    position: relative;
+    border-radius: 20px;
+    overflow: visible;
+
+    img {
+      border-radius: 20px;
+      width: 100%;
+      object-fit: cover;
+      aspect-ratio: 4 / 3;
+    }
+
+    .floating-stats-badge {
+      position: absolute;
+      bottom: -20px;
+      right: -10px;
+      background: var(--accent-color);
+      color: var(--contrast-color);
+      padding: 16px 24px;
+      border-radius: 16px;
+      text-align: center;
+      box-shadow: 0 10px 30px color-mix(in srgb, var(--accent-color), transparent 50%);
+
+      .badge-number {
+        display: block;
+        font-size: 1.6rem;
+        font-weight: 800;
+        line-height: 1;
+      }
+
+      .badge-text {
+        display: block;
+        font-size: 0.8rem;
+        margin-top: 4px;
+        opacity: 0.85;
+      }
+
+      @media (max-width: 576px) {
+        right: 10px;
+        bottom: -15px;
+        padding: 12px 18px;
+
+        .badge-number {
+          font-size: 1.3rem;
+        }
+      }
+    }
+  }
+
+  .perk-card {
+    background: var(--surface-color);
+    border-radius: 16px;
+    padding: 24px 20px;
+    text-align: center;
+    box-shadow: 0 6px 24px color-mix(in srgb, var(--default-color), transparent 92%);
+    transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    height: 100%;
+
+    &:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 14px 40px color-mix(in srgb, var(--default-color), transparent 86%);
+    }
+
+    .perk-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      background: color-mix(in srgb, var(--accent-color), transparent 88%);
+      color: var(--accent-color);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.3rem;
+      margin-bottom: 14px;
+    }
+
+    h5 {
+      font-size: 0.95rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    p {
+      font-size: 0.82rem;
+      color: color-mix(in srgb, var(--default-color), transparent 35%);
+      margin: 0;
+      line-height: 1.5;
+    }
+  }
+
+  .stats-strip {
+    display: flex;
+    justify-content: space-between;
+    background: var(--surface-color);
+    border-radius: 16px;
+    padding: 20px 28px;
+    margin-top: 24px;
+    box-shadow: 0 4px 16px color-mix(in srgb, var(--default-color), transparent 92%);
+
+    .strip-item {
+      text-align: center;
+      flex: 1;
+
+      &:not(:last-child) {
+        border-right: 1px solid color-mix(in srgb, var(--default-color), transparent 88%);
+      }
+
+      strong {
+        display: block;
+        font-size: 1.4rem;
+        font-weight: 800;
+        color: var(--accent-color);
+        line-height: 1;
+      }
+
+      span {
+        display: block;
+        font-size: 0.78rem;
+        color: color-mix(in srgb, var(--default-color), transparent 40%);
+        margin-top: 4px;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+        font-weight: 600;
+      }
+    }
+  }
+
+  .form-card {
+    background: var(--surface-color);
+    border-radius: 20px;
+    padding: 44px 40px;
+    box-shadow: 0 16px 56px color-mix(in srgb, var(--default-color), transparent 88%);
+
+    @media (max-width: 768px) {
+      padding: 28px 20px;
+      border-radius: 16px;
+    }
+
+    .form-card-header {
+      margin-bottom: 32px;
+
+      h3 {
+        font-size: 1.7rem;
+        font-weight: 800;
+        line-height: 1.25;
+        margin-bottom: 8px;
+      }
+
+      p {
+        font-size: 0.95rem;
+        color: color-mix(in srgb, var(--default-color), transparent 35%);
+        margin: 0;
+        line-height: 1.6;
+      }
+    }
+  }
+
+  .form-section-label {
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: var(--accent-color);
+    margin-bottom: 14px;
+    padding-left: 2px;
+  }
+
+  .php-email-form {
+
+    .form-control,
+    .form-select {
+      background-color: color-mix(in srgb, var(--accent-color), transparent 96%);
+      color: var(--default-color);
+      border: 2px solid color-mix(in srgb, var(--default-color), transparent 88%);
+      border-radius: 12px;
+      padding: 14px 18px;
+      font-size: 0.95rem;
+      transition: all 0.3s ease;
+
+      &:focus {
+        border-color: var(--accent-color);
+        box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent-color), transparent 85%);
+        background-color: var(--surface-color);
+      }
+
+      &::placeholder {
+        color: color-mix(in srgb, var(--default-color), transparent 60%);
+      }
+    }
+
+    textarea.form-control {
+      resize: vertical;
+      min-height: 110px;
+    }
+  }
+
+  .schedule-selector {
+    .schedule-card {
+      display: block;
+      cursor: pointer;
+
+      input[type="radio"] {
+        position: absolute;
+        opacity: 0;
+        pointer-events: none;
+      }
+
+      .schedule-card-inner {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+        padding: 20px 16px;
+        border-radius: 14px;
+        border: 2px solid color-mix(in srgb, var(--default-color), transparent 88%);
+        background: var(--surface-color);
+        transition: all 0.3s ease;
+        text-align: center;
+
+        i {
+          font-size: 1.5rem;
+          color: color-mix(in srgb, var(--default-color), transparent 40%);
+          transition: color 0.3s ease;
+        }
+
+        span {
+          font-size: 0.9rem;
+          font-weight: 600;
+        }
+      }
+
+      &:hover .schedule-card-inner {
+        border-color: color-mix(in srgb, var(--accent-color), transparent 50%);
+      }
+
+      input[type="radio"]:checked+.schedule-card-inner {
+        border-color: var(--accent-color);
+        background: color-mix(in srgb, var(--accent-color), transparent 92%);
+        box-shadow: 0 4px 16px color-mix(in srgb, var(--accent-color), transparent 80%);
+
+        i {
+          color: var(--accent-color);
+        }
+      }
+    }
+  }
+
+  .consent-area {
+    background: color-mix(in srgb, var(--accent-color), transparent 95%);
+    padding: 20px 24px;
+    border-radius: 14px;
+
+    .form-check {
+      margin-bottom: 12px;
+
+      &:last-child {
+        margin-bottom: 0;
+      }
+
+      .form-check-input:checked {
+        background-color: var(--accent-color);
+        border-color: var(--accent-color);
+      }
+
+      .form-check-label {
+        font-size: 0.9rem;
+        line-height: 1.5;
+
+        a {
+          color: var(--accent-color);
+          font-weight: 600;
+          text-decoration: underline;
+
+          &:hover {
+            color: color-mix(in srgb, var(--accent-color), transparent 25%);
+          }
+        }
+      }
+    }
+  }
+
+  .btn-submit {
+    background: var(--accent-color);
+    color: var(--contrast-color);
+    border: none;
+    padding: 15px 36px;
+    font-size: 1rem;
+    font-weight: 700;
+    border-radius: 12px;
+    transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    letter-spacing: 0.3px;
+    white-space: nowrap;
+
+    &:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 12px 32px color-mix(in srgb, var(--accent-color), transparent 55%);
+      background: color-mix(in srgb, var(--accent-color), var(--default-color) 10%);
+      color: var(--contrast-color);
+    }
+
+    &:active {
+      transform: translateY(-1px);
+    }
+  }
+
+  .secure-note {
+    font-size: 0.85rem;
+    color: color-mix(in srgb, var(--default-color), transparent 45%);
+
+    i {
+      color: var(--accent-color);
+      margin-right: 4px;
+    }
+  }
+}

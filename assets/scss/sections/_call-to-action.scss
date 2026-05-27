@@ -1,0 +1,146 @@
+// main: ../main.scss
+/*--------------------------------------------------------------
+# Call To Action Section
+--------------------------------------------------------------*/
+.call-to-action {
+  padding-top: 24px;
+  background-color: var(--surface-color);
+  padding-bottom: 154px;
+
+  .cta-wrapper {
+    padding: 0 20px;
+  }
+
+  .label-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent-color);
+    margin-bottom: 32px;
+
+    i {
+      font-size: 14px;
+    }
+  }
+
+  h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    line-height: 1.25;
+    margin-bottom: 24px;
+    letter-spacing: -0.02em;
+
+    @media (max-width: 768px) {
+      font-size: 1.85rem;
+    }
+  }
+
+  .description {
+    font-size: 1.1rem;
+    line-height: 1.75;
+    color: color-mix(in srgb, var(--default-color), transparent 35%);
+    max-width: 520px;
+    margin: 0 auto 48px;
+  }
+
+  .checklist {
+    display: inline-flex;
+    flex-direction: column;
+    gap: 14px;
+    margin-bottom: 48px;
+    text-align: left;
+
+    .checklist-item {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+
+      i {
+        font-size: 18px;
+        color: var(--accent-color);
+        flex-shrink: 0;
+      }
+
+      span {
+        font-size: 15px;
+        font-weight: 500;
+        color: var(--default-color);
+      }
+    }
+  }
+
+  .action-group {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    margin-bottom: 48px;
+
+    @media (max-width: 576px) {
+      flex-direction: column;
+      align-items: center;
+    }
+
+    a {
+      padding: 14px 36px;
+      font-size: 15px;
+      font-weight: 600;
+      border-radius: 4px;
+      transition: all 0.3s ease;
+      display: inline-block;
+    }
+
+    .btn-main {
+      background-color: var(--accent-color);
+      color: var(--contrast-color);
+      border: 2px solid var(--accent-color);
+
+      &:hover {
+        background-color: color-mix(in srgb, var(--accent-color), transparent 10%);
+        color: var(--contrast-color);
+      }
+    }
+
+    .btn-ghost {
+      background-color: transparent;
+      color: var(--default-color);
+      border: 2px solid color-mix(in srgb, var(--default-color), transparent 80%);
+
+      &:hover {
+        border-color: var(--accent-color);
+        color: var(--accent-color);
+      }
+    }
+  }
+
+  .social-proof {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+
+    .stars {
+      display: flex;
+      gap: 2px;
+
+      i {
+        font-size: 13px;
+        color: var(--accent-color);
+      }
+    }
+
+    span {
+      font-size: 13px;
+      color: color-mix(in srgb, var(--default-color), transparent 50%);
+      font-weight: 500;
+    }
+
+    .separator {
+      color: color-mix(in srgb, var(--default-color), transparent 75%);
+    }
+  }
+}
